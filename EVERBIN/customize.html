@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Build your own Everbin: choose size, finish and lid, then enter delivery details.">
+  <title>EVERBIN - Make It Yours</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="announcement"><p>Made for your home. Delivered to your door. Free delivery on every bin</p></div>
+  <header class="site-header">
+    <a class="logo" href="index.html"><svg class="logo-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21v-9M12 12c0-4 3-6 7-6 0 4-3 6-7 6zM12 15c0-3-2-5-6-5 0 3 2 5 6 5z"/></svg>everbin</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="collection.html">Our bins</a></li><li><a href="customize.html" aria-current="page">Make it yours</a></li><li><a href="how-it-works.html">How it works</a></li><li><a href="purpose.html">Our purpose</a></li>
+        <li class="has-sub"><button class="sub-toggle" type="button" aria-expanded="false" aria-controls="learn-menu">Learn</button>
+          <ul id="learn-menu" class="submenu"><li><a href="waste-problem.html">The waste problem</a></li><li><a href="sdg11.html">SDG 11 in the Philippines</a></li><li><a href="sorting-guide.html">Sorting guide</a></li><li><a href="materials.html">Materials</a></li><li><a href="community.html">Community</a></li><li><a href="videos.html">Videos</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="accessibility.html">Accessibility</a></li><li><a href="faq.html">FAQs</a></li><li><a href="contact.html">Contact</a></li><li><a href="references.html">References</a></li></ul></li>
+      </ul>
+    </nav>
+    <a class="button button-dark" href="customize.html">Build your bin <span class="arrow-circle" aria-hidden="true">&#8599;</span></a>
+  </header>
+  <main id="main">
+<header class="page-head"><div class="wrap"><p class="eyebrow">Designed around you</p><h1>Your bin. Not just any bin.</h1></div></header>
+<section class="section"><div class="wrap builder">
+<aside class="preview" aria-label="Order preview"><div id="preview" aria-live="polite"><img id="preview-img" src="EVERBIN HOME.png" alt="Everbin Home preview"><h2 id="preview-title">Your custom Everbin</h2><p id="preview-summary">Everbin Home in Sage Green with a motion sensor lid.</p><p class="price" id="preview-price">P2,290</p></div></aside>
+<div class="form-card"><h2>Create your Everbin</h2><p>Customize your smart bin and enter your delivery details. Fields marked * are required.</p>
+<form id="order-form"><div class="form-grid">
+<div class="field"><label for="size">Size</label><select id="size" name="size"><option value="Mini 12L" data-price="1290" data-img="images/everbin-mini.png">Mini - 12L (bathrooms)</option><option value="Home 45L" data-price="2290" data-img="images/everbin-home.png" selected>Home - 45L (kitchen)</option><option value="Sort 2 x 30L" data-price="3490" data-img="images/everbin-sort.png">Sort - 2 x 30L (waste and recycling)</option></select></div>
+<div class="field"><label for="color">Bin finish</label><select id="color" name="color"><option>Sage Green</option><option>Warm Sand</option><option>Matte Charcoal</option><option>Cloud White</option></select></div>
+<div class="field"><label for="lid">Lid technology</label><select id="lid" name="lid"><option>motion sensor</option><option>voice and motion smart</option><option>soft-close pedal</option></select></div>
+<div class="field"><label for="liners">Liner plan</label><select id="liners" name="liners"><option>one-time purchase (30 liners included)</option><option>auto-delivery every 2 months</option><option>auto-delivery every 4 months</option></select></div>
+<div class="field"><label for="fullname">Full name *</label><input type="text" id="fullname" name="fullname" autocomplete="name" required></div>
+<div class="field"><label for="email">Email address *</label><input type="email" id="email" name="email" autocomplete="email" required></div>
+<div class="field span-2"><label for="address">Street address *</label><input type="text" id="address" name="address" autocomplete="street-address" required></div>
+<div class="field"><label for="city">City *</label><input type="text" id="city" name="city" autocomplete="address-level2" required></div>
+<div class="field"><label for="region">Region *</label><select id="region" name="region" required><option value="">Select region</option><option>NCR (Metro Manila)</option><option>CAR (Cordillera)</option><option>Other Luzon</option><option>Visayas</option><option>Mindanao</option></select></div>
+</div><button class="button button-sage button-full" type="submit">Complete your Everbin order</button><p id="order-status" class="status" role="status"></p></form>
+<p class="small">Already have an account? <button class="link-button" type="button" id="open-signin">Sign in</button></p></div></div></section>
+<dialog id="signin" aria-labelledby="signin-title"><form method="dialog" class="dialog-form"><h2 id="signin-title">Welcome back</h2><p>Sign in to manage your Everbin and liner refills.</p>
+<div class="field"><label for="login-email">Email</label><input type="email" id="login-email" autocomplete="email" required></div>
+<div class="field"><label for="login-pass">Password</label><input type="password" id="login-pass" autocomplete="current-password" required></div>
+<div class="actions"><button class="button button-sage" value="ok">Sign in</button><button class="button button-light" value="cancel" formnovalidate>Close</button></div></form></dialog>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <section aria-labelledby="f1"><h2 id="f1" class="footer-title">everbin</h2>
+        <p>Good design. Better habits. Cleaner living. A student website project aligned with UN SDG 11: Sustainable Cities and Communities.</p></section>
+      <nav aria-label="Shop"><h2 class="footer-title">Shop</h2><ul><li><a href="collection.html">Our bins</a></li><li><a href="customize.html">Make it yours</a></li><li><a href="how-it-works.html">How it works</a></li><li><a href="purpose.html">Our purpose</a></li></ul></nav>
+      <nav aria-label="Learn"><h2 class="footer-title">Learn</h2><ul class="two-col"><li><a href="waste-problem.html">The waste problem</a></li><li><a href="sdg11.html">SDG 11 in the Philippines</a></li><li><a href="sorting-guide.html">Sorting guide</a></li><li><a href="materials.html">Materials</a></li><li><a href="community.html">Community</a></li><li><a href="videos.html">Videos</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="accessibility.html">Accessibility</a></li><li><a href="faq.html">FAQs</a></li><li><a href="contact.html">Contact</a></li><li><a href="references.html">References</a></li></ul></nav>
+    </div>
+    <p class="wrap footer-note">HCI 1 final project. Images and videos are credited on each page; full sources are on the <a href="references.html">references page</a>.</p>
+  </footer>
+</body>
+</html>

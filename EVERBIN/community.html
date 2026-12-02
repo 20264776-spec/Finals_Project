@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Small household habits that make neighbourhoods cleaner.">
+  <title>EVERBIN - Community</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="announcement"><p>Made for your home. Delivered to your door. Free delivery on every bin</p></div>
+  <header class="site-header">
+    <a class="logo" href="index.html"><svg class="logo-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21v-9M12 12c0-4 3-6 7-6 0 4-3 6-7 6zM12 15c0-3-2-5-6-5 0 3 2 5 6 5z"/></svg>everbin</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="collection.html">Our bins</a></li><li><a href="customize.html">Make it yours</a></li><li><a href="how-it-works.html">How it works</a></li><li><a href="purpose.html">Our purpose</a></li>
+        <li class="has-sub"><button class="sub-toggle" type="button" aria-expanded="false" aria-controls="learn-menu">Learn</button>
+          <ul id="learn-menu" class="submenu"><li><a href="waste-problem.html">The waste problem</a></li><li><a href="sdg11.html">SDG 11 in the Philippines</a></li><li><a href="sorting-guide.html">Sorting guide</a></li><li><a href="materials.html">Materials</a></li><li><a href="community.html" aria-current="page">Community</a></li><li><a href="videos.html">Videos</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="accessibility.html">Accessibility</a></li><li><a href="faq.html">FAQs</a></li><li><a href="contact.html">Contact</a></li><li><a href="references.html">References</a></li></ul></li>
+      </ul>
+    </nav>
+    <a class="button button-dark" href="customize.html">Build your bin <span class="arrow-circle" aria-hidden="true">&#8599;</span></a>
+  </header>
+  <main id="main">
+<header class="page-head"><div class="wrap"><p class="eyebrow">Beyond your doorstep</p><h1>Care that spreads</h1><p class="lead">Share these habits with family, neighbours and your barangay.</p></div></header>
+<section class="section "><div class="wrap"><h2>Household sorting checklist</h2><p>Tick what you already do. Your progress updates as you go.</p>
+<form class="checklist" id="checklist"><fieldset><legend>Weekly habits</legend>
+<label><input type="checkbox"> Rinse recyclables before binning</label>
+<label><input type="checkbox"> Keep food scraps separate</label>
+<label><input type="checkbox"> Know my barangay collection days</label>
+<label><input type="checkbox"> Empty the bin before it overflows</label>
+<label><input type="checkbox"> Teach everyone at home where things go</label></fieldset>
+<p id="check-result" role="status">0 of 5 habits done</p><progress id="check-bar" max="5" value="0" aria-label="Habits completed"></progress></form><figure class="media"><img src="images/household-routine.svg" alt="Illustration of a single bin in a home routine" loading="lazy"><figcaption>Habits start in the home.<span class="credit">Credit: original artwork by the author for this project.</span></figcaption></figure></div></section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <section aria-labelledby="f1"><h2 id="f1" class="footer-title">everbin</h2>
+        <p>Good design. Better habits. Cleaner living. A student website project aligned with UN SDG 11: Sustainable Cities and Communities.</p></section>
+      <nav aria-label="Shop"><h2 class="footer-title">Shop</h2><ul><li><a href="collection.html">Our bins</a></li><li><a href="customize.html">Make it yours</a></li><li><a href="how-it-works.html">How it works</a></li><li><a href="purpose.html">Our purpose</a></li></ul></nav>
+      <nav aria-label="Learn"><h2 class="footer-title">Learn</h2><ul class="two-col"><li><a href="waste-problem.html">The waste problem</a></li><li><a href="sdg11.html">SDG 11 in the Philippines</a></li><li><a href="sorting-guide.html">Sorting guide</a></li><li><a href="materials.html">Materials</a></li><li><a href="community.html">Community</a></li><li><a href="videos.html">Videos</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="accessibility.html">Accessibility</a></li><li><a href="faq.html">FAQs</a></li><li><a href="contact.html">Contact</a></li><li><a href="references.html">References</a></li></ul></nav>
+    </div>
+    <p class="wrap footer-note">HCI 1 final project. Images and videos are credited on each page; full sources are on the <a href="references.html">references page</a>.</p>
+  </footer>
+</body>
+</html>

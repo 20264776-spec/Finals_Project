@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How this website supports keyboard users, screen readers and low vision.">
+  <title>EVERBIN - Accessibility</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="announcement"><p>Made for your home. Delivered to your door. Free delivery on every bin</p></div>
+  <header class="site-header">
+    <a class="logo" href="index.html"><svg class="logo-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21v-9M12 12c0-4 3-6 7-6 0 4-3 6-7 6zM12 15c0-3-2-5-6-5 0 3 2 5 6 5z"/></svg>everbin</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="collection.html">Our bins</a></li><li><a href="customize.html">Make it yours</a></li><li><a href="how-it-works.html">How it works</a></li><li><a href="purpose.html">Our purpose</a></li>
+        <li class="has-sub"><button class="sub-toggle" type="button" aria-expanded="false" aria-controls="learn-menu">Learn</button>
+          <ul id="learn-menu" class="submenu"><li><a href="waste-problem.html">The waste problem</a></li><li><a href="sdg11.html">SDG 11 in the Philippines</a></li><li><a href="sorting-guide.html">Sorting guide</a></li><li><a href="materials.html">Materials</a></li><li><a href="community.html">Community</a></li><li><a href="videos.html">Videos</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="accessibility.html" aria-current="page">Accessibility</a></li><li><a href="faq.html">FAQs</a></li><li><a href="contact.html">Contact</a></li><li><a href="references.html">References</a></li></ul></li>
+      </ul>
+    </nav>
+    <a class="button button-dark" href="customize.html">Build your bin <span class="arrow-circle" aria-hidden="true">&#8599;</span></a>
+  </header>
+  <main id="main">
+<header class="page-head"><div class="wrap"><p class="eyebrow">For everyone</p><h1>Accessibility and inclusivity</h1><p class="lead">This site aims for WCAG 2.2 AA.</p></div></header>
+<section class="section "><div class="wrap"><ul class="ticks"><li>Skip link and a consistent menu on every page, fully usable by keyboard.</li><li>Visible focus outlines on every control.</li><li>Alt text on every image; video has controls and no autoplay.</li><li>Semantic landmarks (header, nav, main, section, footer) and ARIA labels where needed.</li><li>Layout adapts from phone to desktop; text can be enlarged without breaking.</li><li>Animation is switched off for people who prefer reduced motion.</li><li>Plain language and examples relevant to Filipino households.</li></ul>
+<h2>Colour contrast</h2><div class="table-scroll" tabindex="0" role="region" aria-label="Contrast table"><table><caption>Contrast ratios of the colour scheme (AA needs 4.5:1)</caption><thead><tr><th scope="col">Use</th><th scope="col">Text</th><th scope="col">Background</th><th scope="col">Ratio</th><th scope="col">Result</th></tr></thead><tbody><tr><th scope="row">Body text</th><td>#262923</td><td>#ffffff</td><td>14.7:1</td><td>Pass</td></tr><tr><th scope="row">Body text on cream</th><td>#262923</td><td>#f8f7f2</td><td>13.7:1</td><td>Pass</td></tr><tr><th scope="row">Muted text on cream</th><td>#4a5149</td><td>#f8f7f2</td><td>7.6:1</td><td>Pass</td></tr><tr><th scope="row">White on green buttons</th><td>#ffffff</td><td>#2f5a3c</td><td>7.9:1</td><td>Pass</td></tr><tr><th scope="row">Cream on forest</th><td>#f8f7f2</td><td>#223328</td><td>12.5:1</td><td>Pass</td></tr><tr><th scope="row">Soft sage on forest</th><td>#a6b2aa</td><td>#223328</td><td>6.1:1</td><td>Pass</td></tr><tr><th scope="row">White on charcoal buttons</th><td>#ffffff</td><td>#262923</td><td>14.7:1</td><td>Pass</td></tr></tbody></table></div>
+<p>Check the standard: <a href="https://www.w3.org/TR/WCAG22/" target="_blank" rel="noopener noreferrer">WCAG 2.2 (W3C, opens in a new tab)</a>.</p></div></section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <section aria-labelledby="f1"><h2 id="f1" class="footer-title">everbin</h2>
+        <p>Good design. Better habits. Cleaner living. A student website project aligned with UN SDG 11: Sustainable Cities and Communities.</p></section>
+      <nav aria-label="Shop"><h2 class="footer-title">Shop</h2><ul><li><a href="collection.html">Our bins</a></li><li><a href="customize.html">Make it yours</a></li><li><a href="how-it-works.html">How it works</a></li><li><a href="purpose.html">Our purpose</a></li></ul></nav>
+      <nav aria-label="Learn"><h2 class="footer-title">Learn</h2><ul class="two-col"><li><a href="waste-problem.html">The waste problem</a></li><li><a href="sdg11.html">SDG 11 in the Philippines</a></li><li><a href="sorting-guide.html">Sorting guide</a></li><li><a href="materials.html">Materials</a></li><li><a href="community.html">Community</a></li><li><a href="videos.html">Videos</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="accessibility.html">Accessibility</a></li><li><a href="faq.html">FAQs</a></li><li><a href="contact.html">Contact</a></li><li><a href="references.html">References</a></li></ul></nav>
+    </div>
+    <p class="wrap footer-note">HCI 1 final project. Images and videos are credited on each page; full sources are on the <a href="references.html">references page</a>.</p>
+  </footer>
+</body>
+</html>
